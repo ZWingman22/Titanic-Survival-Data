@@ -1,0 +1,305 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4          /* Titanic data set from Kaggle, but this is supervised learning prediction. */
+5
+6          /* original challenge data here
+7
+8          https://www.kaggle.com/c/titanic/data
+9
+10         */
+11
+12         /*
+13         sibsp Number of Siblings/Spouses Aboard
+14         parch Number of Parents/Children Aboard
+15
+16         */
+17
+18         data work.titanic1;
+19         infile datalines dsd truncover;
+20         input PassengerId Survived Pclass Name :$80. Sex :$6. Age SibSp Parch Ticket :$20. Fare Cabin :$15. Embarked :$1.;
+21         datalines;
+122        ;
+123        run;
+
+NOTE: The data set WORK.TITANIC1 has 100 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124        proc print data=titanic1;
+125        run;
+
+NOTE: There were 100 observations read from the data set WORK.TITANIC1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+126
+127
+128
+129
+130
+131        /* If propTrain + propValid = 1, then no observation is assigned to testing */
+132        %let propTrain = 0.6;         /* proportion of trainging data */
+133        %let propValid = 0.3;         /* proportion of validation data */
+134        %let propTest = %sysevalf(1 - &propTrain - &propValid); /* remaining are used for testing */
+135
+136        /* Randomly assign each observation to a role; _ROLE_ is indicator variable */
+137        data RandOut;
+138           array p[2] _temporary_ (&propTrain, &propValid);
+139           array labels[3] $ _temporary_ ("Train", "Validate", "Test");
+140           set titanic1;
+141           call streaminit(123);         /* set random number seed */
+142           /* RAND("table") returns 1, 2, or 3 with specified probabilities */
+143           _k = rand("Table", of p[*]);
+144           _ROLE_ = labels[_k];          /* use _ROLE_ = _k if you prefer numerical categories */
+145           drop _k;
+146        run;
+
+NOTE: There were 100 observations read from the data set WORK.TITANIC1.
+NOTE: The data set WORK.RANDOUT has 100 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+147
+148        proc freq data=RandOut order=freq;
+149           tables _ROLE_ / nocum;
+150        run;
+NOTE: There were 100 observations read from the data set WORK.RANDOUT.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151
+152        /*proc print data=RandOut;
+153        run;*/
+154
+155
+156
+157
+158        /*create new tables*/
+159        data train;
+160        set RandOut (where=(_ROLE_ = 'Train'));
+161        run;
+
+NOTE: There were 50 observations read from the data set WORK.RANDOUT.
+      WHERE _ROLE_='Train';
+NOTE: The data set WORK.TRAIN has 50 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+162        /*proc print data=train;
+163        run;
+164        */
+165
+166
+167        data validate;
+168        set RandOut (where=(_ROLE_ = 'Validate'));
+169        run;
+
+NOTE: There were 26 observations read from the data set WORK.RANDOUT.
+      WHERE _ROLE_='Validate';
+NOTE: The data set WORK.VALIDATE has 26 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+170
+171        data test;
+172        set RandOut (where=(_ROLE_ = 'Test'));
+173        run;
+
+NOTE: There were 24 observations read from the data set WORK.RANDOUT.
+      WHERE _ROLE_='Test';
+NOTE: The data set WORK.TEST has 24 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+174
+175
+176
+177        /* Checking the frequency of the Target Variable Survived of the Train set */
+178        proc freq data=work.train; table Survived;
+179        run;
+NOTE: There were 50 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+180
+181
+182
+183        proc logistic data=train;
+184        class Embarked Parch Pclass Sex SibSp Survived;
+185        model Survived(event='1') = Age Fare Embarked Parch Pclass Sex SibSp /
+186        selection=stepwise expb stb lackfit;
+187        output out = temp p=new;
+188        store titanic_logistic_step;
+189        run;
+NOTE: PROC LOGISTIC is modeling the probability that Survived=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 0.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 2.
+NOTE: The data set WORK.TEMP has 50 observations and 15 variables.
+NOTE: The LOGISTIC procedure generated the model item store WORK.TITANIC_LOGISTIC_STEP.
+NOTE: There were 50 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+190
+191
+192
+193        proc logistic data=train;
+194        class Embarked Parch Pclass Sex SibSp Survived;
+195        model Survived(event='1') = Age Fare Embarked Parch Pclass Sex SibSp /
+196        selection=forward expb stb lackfit;
+197        output out = temp p=new;
+198        store titanic_logistic_forw;
+199        run;
+NOTE: PROC LOGISTIC is modeling the probability that Survived=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 0.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 2.
+NOTE: The data set WORK.TEMP has 50 observations and 15 variables.
+NOTE: The LOGISTIC procedure generated the model item store WORK.TITANIC_LOGISTIC_FORW.
+NOTE: There were 50 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+200
+201
+202
+203        proc logistic data=train;
+204        class Embarked Parch Pclass Sex SibSp Survived;
+205        model Survived(event='1') = Age Fare Embarked Parch Pclass Sex SibSp /
+206        selection=backward expb stb lackfit;
+207        output out = temp p=new;
+208        store titanic_logistic_back;
+209        run;
+NOTE: PROC LOGISTIC is modeling the probability that Survived=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 0.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 2.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 3.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 4.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied in Step 5.
+NOTE: The data set WORK.TEMP has 50 observations and 15 variables.
+NOTE: The LOGISTIC procedure generated the model item store WORK.TITANIC_LOGISTIC_BACK.
+NOTE: There were 50 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+210
+211
+212        /*
+213        based on the original dataset sex, pclass, and age are the only predictors
+214        that are suggested to be kept using forward, backward, and stepwise selection.
+215        */
+216
+217
+218
+219        /* Testing with model titanic_logistic_step */
+220        proc plm source=titanic_logistic_step;
+221        score data=validate out=validate1_scored predicted=p / ilink;
+222        run;
+NOTE: PROC PLM: loaded 4 fit statistic(s) from item store.
+NOTE: PROCEDURE PLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+223
+224
+225        data validate1_scored;
+226        set validate1_scored;
+227        if p > 0.5 then Survived_predict = 1;
+228        else Survived_predict = 0;
+229        keep PassengerId Survived Survived_predict;
+230        run;
+
+NOTE: There were 26 observations read from the data set WORK.VALIDATE1_SCORED.
+NOTE: The data set WORK.VALIDATE1_SCORED has 26 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+231        /*proc print data=validate1_scored;
+232        run;*/
+233
+234
+235
+236        data validate1_scored;
+237        set validate1_scored;
+238        if Survived = 1 and Survived_predict = 1 then Success = 'True';
+239        else if Survived = 0 and Survived_predict = 0 then Success = 'True';
+240        else Success = 'Fail';
+241        run;
+
+NOTE: There were 26 observations read from the data set WORK.VALIDATE1_SCORED.
+NOTE: The data set WORK.VALIDATE1_SCORED has 26 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+242        proc print data=validate1_scored;
+243        run;
+
+NOTE: There were 26 observations read from the data set WORK.VALIDATE1_SCORED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+244
+245        proc freq data=validate1_scored order=freq;
+246           tables Success / nocum;
+247        run;
+NOTE: There were 26 observations read from the data set WORK.VALIDATE1_SCORED.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+248
+249
+250
+251        /*
+252        Our success rate is about 52%. This is no better than random guess.
+253
+254        */
+255
+256
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+267
+268
+269

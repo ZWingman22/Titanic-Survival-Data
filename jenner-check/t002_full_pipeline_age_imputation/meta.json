@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_full_pipeline_age_imputation",
+  "source_file": "Titanic Project.sas",
+  "source_blob_sha": "fcfa82b2a2ed23299ef483c8b351f669121ff4e6",
+  "source_commit": "e2909c688bd8e26b6cc80ecc9c54f39c129523e9",
+  "notes": "Kaggle Titanic logistic-regression pipeline (Titanic Project.sas). PROC IMPORT of train.csv replaced by an inline datalines step holding 100 rows sampled from train.csv; analysis steps unchanged. Full script; the curly quotes in two TITLE statements and one commented-out PROC EXPORT path were changed to straight quotes."
+}
