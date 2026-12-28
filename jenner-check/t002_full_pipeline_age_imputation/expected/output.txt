@@ -1,0 +1,2080 @@
+                                                   The Jenner System               07:22 Monday, December 28, 2026     1
+
+                  Passenger
+           Obs        Id       Survived    Pclass    Name
+
+             1        11           1          3      Sandstrom, Miss. Marguerite Rut
+             2        29           1          3      O'Dwyer, Miss. Ellen "Nellie"
+             3        32           1          1      Spencer, Mrs. William Augustus (Marie Eugenie)
+             4        36           0          1      Holverson, Mr. Alexander Oskar
+             5        46           0          3      Rogers, Mr. William John
+             6        50           0          3      Arnold-Franchi, Mrs. Josef (Josefine Franchi)
+             7        66           1          3      Moubarek, Master. Gerios
+             8        82           1          3      Sheerlinck, Mr. Jan Baptist
+             9        90           0          3      Celotti, Mr. Francesco
+            10       102           0          3      Petroff, Mr. Pastcho ("Pentcho")
+            11       107           1          3      Salkjelsvik, Miss. Anna Kristine
+            12       117           0          3      Connors, Mr. Patrick
+            13       127           0          3      McMahon, Mr. Martin
+            14       138           0          1      Futrelle, Mr. Jacques Heath
+            15       144           0          3      Burke, Mr. Jeremiah
+            16       147           1          3      Andersson, Mr. August Edvard ("Wennerstrom")
+            17       150           0          2      Byles, Rev. Thomas Roussel Davids
+            18       173           1          3      Johnson, Miss. Eleanor Ileen
+            19       176           0          3      Klasen, Mr. Klas Albin
+            20       182           0          2      Pernot, Mr. Rene
+            21       229           0          2      Fahlstrom, Mr. Arne Jonas
+            22       241           0          3      Zabour, Miss. Thamine
+            23       245           0          3      Attalah, Mr. Sleiman
+            24       258           1          1      Cherry, Miss. Gladys
+            25       263           0          1      Taussig, Mr. Emil
+            26       271           0          1      Cairns, Mr. Alexander
+            27       274           0          1      Natsch, Mr. Charles H
+            28       283           0          3      de Pelsmaeker, Mr. Alfons
+            29       290           1          3      Connolly, Miss. Kate
+            30       299           1          1      Saalfeld, Mr. Adolphe
+            31       309           0          2      Abelson, Mr. Samuel
+            32       310           1          1      Francatelli, Miss. Laura Mabel
+            33       311           1          1      Hays, Miss. Margaret Bechstein
+            34       320           1          1      Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)
+            35       337           0          1      Pears, Mr. Thomas Clinton
+            36       346           1          2      Brown, Miss. Amelia "Mildred"
+            37       352           0          1      Williams-Lambert, Mr. Fletcher Fellows
+            38       359           1          3      McGovern, Miss. Mary
+            39       363           0          3      Barbara, Mrs. (Catherine David)
+            40       367           1          1      Warren, Mrs. Frank Manley (Anna Sophia Atkinson)
+            41       386           0          2      Davies, Mr. Charles Henry
+            42       388           1          2      Buss, Miss. Kate
+            43       403           0          3      Jussila, Miss. Mari Aina
+            44       404           0          3      Hakkarainen, Mr. Pekka Pietari
+            45       406           0          2      Gale, Mr. Shadrach
+            46       416           0          3      Meek, Mrs. Thomas (Annie Louise Rowley)
+            47       424           0          3      Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)
+            48       426           0          3      Wiseman, Mr. Phillippe
+            49       429           0          3      Flynn, Mr. James
+            50       430           1          3      Pickard, Mr. Berk (Berk Trembisky)
+            51       431           1          1      Bjornstrom-Steffansson, Mr. Mauritz Hakan
+            52       435           0          1      Silvey, Mr. William Baird
+            53       440           0          2      Kvillner, Mr. Johan Henrik Johannesson
+            54       453           0          1      Foreman, Mr. Benjamin Laventall
+            55       454           1          1      Goldenberg, Mr. Samuel L
+            56       457           0          1      Millet, Mr. Francis Davis
+            57       467           0          2      Campbell, Mr. William
+            58       469           0          3      Scanlan, Mr. James
+            59       471           0          3      Keefe, Mr. Arthur
+            60       474           1          2      Jerwan, Mrs. Amin S (Marie Marthe Thuillard)
+            61       478           0          3      Braund, Mr. Lewis Richard
+            62       480           1          3      Hirvonen, Miss. Hildur E
+            63       488           0          1      Kent, Mr. Edward Austin
+            64       490           1          3      Coutts, Master. Eden Leslie "Neville"
+            65       508           1          1      Bradley, Mr. George ("George Arthur Brayton")
+            66       527           1          2      Ridsdale, Miss. Lucy
+            67       538           1          1      LeRoy, Miss. Bertha
+            68       570           1          3      Jonsson, Mr. Carl
+            69       588           1          1      Frolicher-Stehli, Mr. Maxmillian
+            70       599           0          3      Boulos, Mr. Hanna
+            71       617           0          3      Danbom, Mr. Ernst Gilbert
+            72       626           0          1      Sutton, Mr. Frederick
+            73       630           0          3      O'Connell, Mr. Patrick D
+            74       633           1          1      Stahelin-Maeglin, Dr. Max
+            75       653           0          3      Kalvik, Mr. Johannes Halvorsen
+            76       655           0          3      Hegarty, Miss. Hanora "Nora"
+            77       672           0          1      Davidson, Mr. Thornton
+            78       683           0          3      Olsvigen, Mr. Thor Anderson
+            79       697           0          3      Kelly, Mr. James
+            80       709           1          1      Cleaver, Miss. Alice
+            81       719           0          3      McEvoy, Mr. Michael
+            82       723           0          2      Gillespie, Mr. William Henry
+            83       735           0          2      Troupiansky, Mr. Moses Aaron
+            84       738           1          1      Lesurer, Mr. Gustave J
+            85       739           0          3      Ivanoff, Mr. Kanio
+            86       748           1          2      Sinkkonen, Miss. Anna
+            87       774           0          3      Elias, Mr. Dibo
+            88       786           0          3      Harmer, Mr. Abraham (David Lishin)
+            89       790           0          1      Guggenheim, Mr. Benjamin
+            90       805           1          3      Hedman, Mr. Oskar Arvid
+            91       806           0          3      Johansson, Mr. Karl Johan
+            92       824           1          3      Moor, Mrs. (Beila)
+            93       829           1          3      McCormack, Mr. Thomas Joseph
+            94       832           1          2      Richards, Master. George Sibley
+            95       833           0          3      Saad, Mr. Amin
+            96       846           0          3      Abbing, Mr. Anthony
+            97       849           0          2      Harper, Rev. John
+            98       850           1          1      Goldenberg, Mrs. Samuel L (Edwiga Grabowska)
+            99       879           0          3      Laleff, Mr. Kristo
+           100       881           1          2      Shelley, Mrs. William (Imanita Parrish Hall)
+
+                                     Sib
+           Obs     Sex       Age      Sp    Parch    Ticket                  Fare    Cabin      Embarked
+
+             1    female     4.00     1       1      PP 9549               16.700    G6            S
+             2    female      .       0       0      330959                 7.879                  Q
+             3    female      .       1       0      PC 17569             146.521    B78           C
+             4    male      42.00     1       0      113789                52.000                  S
+             5    male        .       0       0      S.C./A.4. 23567        8.050                  S
+             6    female    18.00     1       0      349237                17.800                  S
+             7    male        .       1       1      2661                  15.246                  C
+             8    male      29.00     0       0      345779                 9.500                  S
+             9    male      24.00     0       0      343275                 8.050                  S
+            10    male        .       0       0      349215                 7.896                  S
+            11    female    21.00     0       0      343120                 7.650                  S
+            12    male      70.50     0       0      370369                 7.750                  Q
+            13    male        .       0       0      370372                 7.750                  Q
+            14    male      37.00     1       0      113803                53.100    C123          S
+            15    male      19.00     0       0      365222                 6.750                  Q
+            16    male      27.00     0       0      350043                 7.796                  S
+            17    male      42.00     0       0      244310                13.000                  S
+            18    female     1.00     1       1      347742                11.133                  S
+            19    male      18.00     1       1      350404                 7.854                  S
+            20    male        .       0       0      SC/PARIS 2131         15.050                  C
+            21    male      18.00     0       0      236171                13.000                  S
+            22    female      .       1       0      2665                  14.454                  C
+            23    male      30.00     0       0      2694                   7.225                  C
+            24    female    30.00     0       0      110152                86.500    B77           S
+            25    male      52.00     1       1      110413                79.650    E67           S
+            26    male        .       0       0      113798                31.000                  S
+            27    male      37.00     0       1      PC 17596              29.700    C118          C
+            28    male      16.00     0       0      345778                 9.500                  S
+            29    female    22.00     0       0      370373                 7.750                  Q
+            30    male        .       0       0      19988                 30.500    C106          S
+            31    male      30.00     1       0      P/PP 3381             24.000                  C
+            32    female    30.00     0       0      PC 17485              56.929    E36           C
+            33    female    24.00     0       0      11767                 83.158    C54           C
+            34    female    40.00     1       1      16966                134.500    E34           C
+            35    male      29.00     1       0      113776                66.600    C2            S
+            36    female    24.00     0       0      248733                13.000    F33           S
+            37    male        .       0       0      113510                35.000    C128          S
+            38    female      .       0       0      330931                 7.879                  Q
+            39    female    45.00     0       1      2691                  14.454                  C
+            40    female    60.00     1       0      110813                75.250    D37           C
+            41    male      18.00     0       0      S.O.C. 14879          73.500                  S
+            42    female    36.00     0       0      27849                 13.000                  S
+            43    female    21.00     1       0      4137                   9.825                  S
+            44    male      28.00     1       0      STON/O2. 3101279      15.850                  S
+            45    male      34.00     1       0      28664                 21.000                  S
+            46    female      .       0       0      343095                 8.050                  S
+            47    female    28.00     1       1      347080                14.400                  S
+            48    male        .       0       0      A/4. 34244             7.250                  S
+            49    male        .       0       0      364851                 7.750                  Q
+            50    male      32.00     0       0      SOTON/O.Q. 392078      8.050    E10           S
+            51    male      28.00     0       0      110564                26.550    C52           S
+            52    male      50.00     1       0      13507                 55.900    E44           S
+            53    male      31.00     0       0      C.A. 18723            10.500                  S
+            54    male      30.00     0       0      113051                27.750    C111          C
+            55    male      49.00     1       0      17453                 89.104    C92           C
+            56    male      65.00     0       0      13509                 26.550    E38           S
+            57    male        .       0       0      239853                 0.000                  S
+            58    male        .       0       0      36209                  7.725                  Q
+            59    male        .       0       0      323592                 7.250                  S
+            60    female    23.00     0       0      SC/AH Basle 541       13.792    D             C
+            61    male      29.00     1       0      3460                   7.046                  S
+            62    female     2.00     0       1      3101298               12.288                  S
+            63    male      58.00     0       0      11771                 29.700    B37           C
+            64    male       9.00     1       1      C.A. 37671            15.900                  S
+            65    male        .       0       0      111427                26.550                  S
+            66    female    50.00     0       0      W./C. 14258           10.500                  S
+            67    female    30.00     0       0      PC 17761             106.425                  C
+            68    male      32.00     0       0      350417                 7.854                  S
+            69    male      60.00     1       1      13567                 79.200    B41           C
+            70    male        .       0       0      2664                   7.225                  C
+            71    male      34.00     1       1      347080                14.400                  S
+            72    male      61.00     0       0      36963                 32.321    D50           S
+            73    male        .       0       0      334912                 7.733                  Q
+            74    male      32.00     0       0      13214                 30.500    B50           C
+            75    male      21.00     0       0      8475                   8.433                  S
+            76    female    18.00     0       0      365226                 6.750                  Q
+            77    male      31.00     1       0      F.C. 12750            52.000    B71           S
+            78    male      20.00     0       0      6563                   9.225                  S
+            79    male      44.00     0       0      363592                 8.050                  S
+            80    female    22.00     0       0      113781               151.550                  S
+            81    male        .       0       0      36568                 15.500                  Q
+            82    male      34.00     0       0      12233                 13.000                  S
+            83    male      23.00     0       0      233639                13.000                  S
+            84    male      35.00     0       0      PC 17755             512.329    B101          C
+            85    male        .       0       0      349201                 7.896                  S
+            86    female    30.00     0       0      250648                13.000                  S
+            87    male        .       0       0      2674                   7.225                  C
+            88    male      25.00     0       0      374887                 7.250                  S
+            89    male      46.00     0       0      PC 17593              79.200    B82 B84       C
+            90    male      27.00     0       0      347089                 6.975                  S
+            91    male      31.00     0       0      347063                 7.775                  S
+            92    female    27.00     0       1      392096                12.475    E121          S
+            93    male        .       0       0      367228                 7.750                  Q
+            94    male       0.83     1       1      29106                 18.750                  S
+            95    male        .       0       0      2671                   7.229                  C
+            96    male      42.00     0       0      C.A. 5547              7.550                  S
+            97    male      28.00     0       1      248727                33.000                  S
+            98    female      .       1       0      17453                 89.104    C92           C
+            99    male        .       0       0      349217                 7.896                  S
+           100    female    25.00     0       1      230433                26.000                  S
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                           _ROLE_      Frequency     Percent
+                                           ---------------------------------
+                                           Train             50       50.00
+                                           Validate          26       26.00
+                                           Test              24       24.00
+                                                   The Jenner System               07:22 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                             Survived    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                    0          28       56.00            28        56.00
+                                    1          22       44.00            50       100.00
+                                                   The Jenner System               07:22 Monday, December 28, 2026     4
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN      
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     36
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         19
+                                                    2         1         17
+
+                                           Probability modeled is Survived=1.
+
+
+                                              Stepwise Selection Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                              Step  0. Intercept entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                   -2 Log L = 49.795
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                16.4710      9      0.0577
+
+
+                                              Step  1. Effect Sex entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      41.565
+                                            SC            53.379      44.732
+                                            -2 Log L      49.795      37.565
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     12.2307      1      0.0005
+                                    Score                11.4158      1      0.0007
+                                    Wald                  9.2370      1      0.0024
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 7.7382      8      0.4595
+
+
+                                 NOTE: No effects for the model in Step 1 are removed.
+
+
+                                             Step  2. Effect Parch entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      39.140
+                                            SC            53.379      43.891
+                                            -2 Log L      49.795      33.140
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     16.6553      2      0.0002
+                                    Score                14.4173      2      0.0007
+                                    Wald                 10.9308      2      0.0042
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 3.9765      7      0.7825
+
+
+                                 NOTE: No effects for the model in Step 2 are removed.
+
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+
+                                             Summary of Stepwise Selection                       
+
+                                   Effect              Number       Score        Wald
+                        Step  Entered  Removed     DF      In  Chi-Square  Chi-Square  Pr > ChiSq
+                       -----  -------  -------  -----  ------  ----------  ----------  ----------
+                           1  Sex                   1       1     11.4158                  0.0007
+                           2  Parch                 1       2      4.4110                  0.0357
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      3.9200      0.0477
+                                         Sex         1      9.7275      0.0018
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.9572    0.5778      2.7441      0.0976                      .     2.604
+         Parch      0           1   -1.0592    0.5350      3.9200      0.0477                -0.4924     0.347
+         Sex        female      1    1.5411    0.4941      9.7275      0.0018                 0.8278     4.670
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.120    0.015     0.979
+                                   Sex   female vs male    21.806    3.143   151.272
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   73.7  Somers' D  0.681
+                             Percent Discordant    5.6  Gamma      0.859
+                             Percent Tied         20.7  Tau-a      0.349
+                             Pairs                 323  c          0.841
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     18         3      2.92        15     15.08
+                                      2      5         3      3.08         2      1.92
+                                      3     10         8      8.08         2      1.92
+                                      4      3         3      2.92         0      0.08
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0987      2      0.9519
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     5
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN      
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     36
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         19
+                                                    2         1         17
+
+                                           Probability modeled is Survived=1.
+
+
+                                              Forward Selection Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                              Step  0. Intercept entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                   -2 Log L = 49.795
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                16.4710      9      0.0577
+
+
+                                              Step  1. Effect Sex entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      41.565
+                                            SC            53.379      44.732
+                                            -2 Log L      49.795      37.565
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     12.2307      1      0.0005
+                                    Score                11.4158      1      0.0007
+                                    Wald                  9.2370      1      0.0024
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 7.7382      8      0.4595
+
+
+                                             Step  2. Effect Parch entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      39.140
+                                            SC            53.379      43.891
+                                            -2 Log L      49.795      33.140
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     16.6553      2      0.0002
+                                    Score                14.4173      2      0.0007
+                                    Wald                 10.9308      2      0.0042
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 3.9765      7      0.7825
+
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+
+                                             Summary of Forward Selection             
+
+                                        Effect          Number       Score
+                                  Step  Entered     DF      In  Chi-Square  Pr > ChiSq
+                                 -----  -------  -----  ------  ----------  ----------
+                                     1  Sex          1       1     11.4158      0.0007
+                                     2  Parch        1       2      4.4110      0.0357
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      3.9200      0.0477
+                                         Sex         1      9.7275      0.0018
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.9572    0.5778      2.7441      0.0976                      .     2.604
+         Parch      0           1   -1.0592    0.5350      3.9200      0.0477                -0.4924     0.347
+         Sex        female      1    1.5411    0.4941      9.7275      0.0018                 0.8278     4.670
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.120    0.015     0.979
+                                   Sex   female vs male    21.806    3.143   151.272
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   73.7  Somers' D  0.681
+                             Percent Discordant    5.6  Gamma      0.859
+                             Percent Tied         20.7  Tau-a      0.349
+                             Pairs                 323  c          0.841
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     18         3      2.92        15     15.08
+                                      2      5         3      3.08         2      1.92
+                                      3     10         8      8.08         2      1.92
+                                      4      3         3      2.92         0      0.08
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0987      2      0.9519
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     6
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN      
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     36
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         19
+                                                    2         1         17
+
+                                           Probability modeled is Survived=1.
+
+
+                                             Backward Elimination Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                      Step  0. The following effects were entered:
+
+
+                               Intercept  Age  Fare  Embarked  Parch  Pclass  Sex  SibSp
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      48.078
+                                            SC            53.379      63.913
+                                            -2 Log L      49.795      28.078
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     21.7175      9      0.0098
+                                    Score                16.4710      9      0.0577
+                                    Wald                  7.1821      9      0.6182
+
+
+                                            Step  1. Effect Fare is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      46.204
+                                            SC            53.379      60.456
+                                            -2 Log L      49.795      28.204
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     21.5913      8      0.0057
+                                    Score                16.4343      8      0.0366
+                                    Wald                  7.0678      8      0.5293
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 0.1179      1      0.7314
+
+
+                                           Step  2. Effect Pclass is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      43.509
+                                            SC            53.379      54.594
+                                            -2 Log L      49.795      29.509
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     20.2860      6      0.0025
+                                    Score                16.1645      6      0.0129
+                                    Wald                  9.1116      6      0.1674
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 1.2828      3      0.7332
+
+
+                                            Step  3. Effect Age is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      41.636
+                                            SC            53.379      51.137
+                                            -2 Log L      49.795      29.636
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     20.1597      5      0.0012
+                                    Score                16.1640      5      0.0064
+                                    Wald                  9.3724      5      0.0951
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 1.3740      4      0.8487
+
+
+                                          Step  4. Effect Embarked is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      40.018
+                                            SC            53.379      46.352
+                                            -2 Log L      49.795      32.018
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     17.7771      3      0.0005
+                                    Score                14.8167      3      0.0020
+                                    Wald                 10.4088      3      0.0154
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 2.9488      6      0.8152
+
+
+                                           Step  5. Effect SibSp is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           51.795      39.140
+                                            SC            53.379      43.891
+                                            -2 Log L      49.795      33.140
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     16.6553      2      0.0002
+                                    Score                14.4173      2      0.0007
+                                    Wald                 10.9308      2      0.0042
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 3.9765      7      0.7825
+
+
+               NOTE: No (additional) effects met the 0.05 significance level for removal from the model.
+
+
+                                            Summary of Backward Elimination            
+
+                                         Effect          Number        Wald
+                                  Step  Removed      DF      In  Chi-Square  Pr > ChiSq
+                                 -----  --------  -----  ------  ----------  ----------
+                                     1  Fare          1       6      0.1160      0.7334
+                                     2  Pclass        2       5      0.9266      0.6292
+                                     3  Age           1       4      0.1239      0.7248
+                                     4  Embarked      2       3      2.0793      0.3536
+                                     5  SibSp         1       2      0.9727      0.3240
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      3.9200      0.0477
+                                         Sex         1      9.7275      0.0018
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.9572    0.5778      2.7441      0.0976                      .     2.604
+         Parch      0           1   -1.0592    0.5350      3.9200      0.0477                -0.4924     0.347
+         Sex        female      1    1.5411    0.4941      9.7275      0.0018                 0.8278     4.670
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.120    0.015     0.979
+                                   Sex   female vs male    21.806    3.143   151.272
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   73.7  Somers' D  0.681
+                             Percent Discordant    5.6  Gamma      0.859
+                             Percent Tied         20.7  Tau-a      0.349
+                             Pairs                 323  c          0.841
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     18         3      2.92        15     15.08
+                                      2      5         3      3.08         2      1.92
+                                      3     10         8      8.08         2      1.92
+                                      4      3         3      2.92         0      0.08
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0987      2      0.9519
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     7
+
+
+                                                   The PLM Procedure
+
+
+
+                                                   Store Information                            
+
+                       Item Store             WORK.TITANIC_LOGISTIC_STEP                        
+                       Data Set Created From  WORK.TRAIN                                        
+                       Created By             PROC LOGISTIC                                     
+                       Date Created           28DEC26:07:22:58                                  
+                       Response Variable      Survived                                          
+                       Link Function          Logit                                             
+                       Distribution           Binary                                            
+                       Class Variables        Embarked Parch Pclass Sex SibSp Survived          
+                       Model Effects          Intercept Age Fare Embarked Parch Pclass Sex SibSp
+
+
+
+               Class Level Information
+
+  Class                Levels    Values
+  embarked                  3    C Q S
+  parch                     2    0 1
+  pclass                    3    1 2 3
+  sex                       2    female male
+  sibsp                     2    0 1
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     8
+
+                                         Passenger                Survived_
+                                  Obs        Id       Survived     predict     Success
+
+                                    1       144           0           0         True
+                                    2       147           1           0         Fail
+                                    3       173           1           1         True
+                                    4       263           0           1         Fail
+                                    5       271           0           0         True
+                                    6       283           0           0         True
+                                    7       337           0           0         True
+                                    8       367           1           1         True
+                                    9       403           0           1         Fail
+                                   10       424           0           1         Fail
+                                   11       426           0           0         True
+                                   12       431           1           0         Fail
+                                   13       454           1           0         Fail
+                                   14       467           0           0         True
+                                   15       469           0           0         True
+                                   16       471           0           0         True
+                                   17       488           0           0         True
+                                   18       599           0           0         True
+                                   19       617           0           1         Fail
+                                   20       630           0           0         True
+                                   21       633           1           0         Fail
+                                   22       653           0           0         True
+                                   23       672           0           0         True
+                                   24       790           0           0         True
+                                   25       824           1           1         True
+                                   26       829           1           0         Fail
+
+                                                   The Jenner System               07:22 Monday, December 28, 2026     9
+
+                                                   The FREQ Procedure
+
+                                            Success    Frequency     Percent
+                                            --------------------------------
+                                            True             17       65.38
+                                            Fail              9       34.62
+                                                   The Jenner System               07:22 Monday, December 28, 2026    10
+
+                                                  The MEANS Procedure
+
+                     N
+Variable       N  Miss          Mean       Std Dev       Minimum      1st Pctl      5th Pctl     10th Pctl     25th Pctl
+------------------------------------------------------------------------------------------------------------------------
+PassengerId  100     0   445.2200000   246.2999559    11.0000000    20.0000000    48.0000000   104.5000000   267.0000000
+Survived     100     0     0.3900000     0.4902071     0.0000000     0.0000000     0.0000000     0.0000000     0.0000000
+Pclass       100     0     2.2200000     0.8828329     1.0000000     1.0000000     1.0000000     1.0000000     1.0000000
+Age           72    28    31.1018056    14.4386671     0.8300000     0.8300000     4.0000000    18.0000000    22.5000000
+SibSp        100     0     0.2700000     0.4461960     0.0000000     0.0000000     0.0000000     0.0000000     0.0000000
+Parch        100     0     0.1700000     0.3775252     0.0000000     0.0000000     0.0000000     0.0000000     0.0000000
+Fare         100     0    32.0787500    57.9639775     0.0000000     3.3750000     7.1354000     7.2500000     7.8667000
+------------------------------------------------------------------------------------------------------------------------
+
+            Variable        50th Pctl     75th Pctl     90th Pctl     95th Pctl     99th Pctl       Maximum
+            -----------------------------------------------------------------------------------------------
+            PassengerId   430.5000000   654.0000000   805.5000000   839.5000000   880.0000000   881.0000000
+            Survived        0.0000000     1.0000000     1.0000000     1.0000000     1.0000000     1.0000000
+            Pclass          3.0000000     3.0000000     3.0000000     3.0000000     3.0000000     3.0000000
+            Age            30.0000000    37.0000000    50.0000000    60.0000000    70.5000000    70.5000000
+            SibSp           0.0000000     1.0000000     1.0000000     1.0000000     1.0000000     1.0000000
+            Parch           0.0000000     0.0000000     1.0000000     1.0000000     1.0000000     1.0000000
+            Fare           13.0000000    30.5000000    79.4250000    97.7646000   331.9396000   512.3292000
+            -----------------------------------------------------------------------------------------------
+
+                             Frequency tables for categorical variables in the training set                           11
+                                                                                   07:22 Monday, December 28, 2026
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+                                    Missing   Nonmissing
+Variable                 Levels      Levels       Levels
+--------------------------------------------------------
+Survived                      2           0            2
+Sex                           2           0            2
+Pclass                        3           0            3
+SibSp                         2           0            2
+Parch                         2           0            2
+Embarked                      3           0            3
+Cabin                        30           1           29
+
+
+                                                                  Cumulative    Cumulative
+                             Survived    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                    0          61       61.00            61        61.00
+                                    1          39       39.00           100       100.00
+
+                                                                 Cumulative    Cumulative
+                              Sex       Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              female          30       30.00            30        30.00
+                              male            70       70.00           100       100.00
+
+                                                                 Cumulative    Cumulative
+                              Pclass    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   1          30       30.00            30        30.00
+                                   2          18       18.00            48        48.00
+                                   3          52       52.00           100       100.00
+
+                                                                 Cumulative    Cumulative
+                               SibSp    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   0          73       73.00            73        73.00
+                                   1          27       27.00           100       100.00
+
+                                                                 Cumulative    Cumulative
+                               Parch    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   0          83       83.00            83        83.00
+                                   1          17       17.00           100       100.00
+
+                                                                  Cumulative    Cumulative
+                             Embarked    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             C                 25       25.00            25        25.00
+                             Q                 12       12.00            37        37.00
+                             S                 63       63.00           100       100.00
+
+                                                                  Cumulative    Cumulative
+                              Cabin      Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              B101              1        3.33             1         3.33
+                              B37               1        3.33             2         6.67
+                              B41               1        3.33             3        10.00
+                              B50               1        3.33             4        13.33
+                              B71               1        3.33             5        16.67
+                              B77               1        3.33             6        20.00
+                              B78               1        3.33             7        23.33
+                              B82 B84           1        3.33             8        26.67
+                              C106              1        3.33             9        30.00
+                              C111              1        3.33            10        33.33
+                              C118              1        3.33            11        36.67
+                              C123              1        3.33            12        40.00
+                              C128              1        3.33            13        43.33
+                              C2                1        3.33            14        46.67
+                              C52               1        3.33            15        50.00
+                              C54               1        3.33            16        53.33
+                              C92               2        6.67            18        60.00
+                              D                 1        3.33            19        63.33
+                              D37               1        3.33            20        66.67
+                              D50               1        3.33            21        70.00
+                              E10               1        3.33            22        73.33
+                              E121              1        3.33            23        76.67
+                              E34               1        3.33            24        80.00
+                              E36               1        3.33            25        83.33
+                              E38               1        3.33            26        86.67
+                              E44               1        3.33            27        90.00
+                              E67               1        3.33            28        93.33
+                              F33               1        3.33            29        96.67
+                              G6                1        3.33            30       100.00
+
+                                                 Frequency Missing = 70
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    12
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Age
+
+Pclass                N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                    24        22.00        30.00        37.00        51.00        65.00        40.75        13.15
+2                    16         0.83        23.00        29.00        34.00        50.00        27.93        11.09
+3                    32         1.00        18.50        26.00        30.50        70.50        25.45        13.40
+------------------------------------------------------------------------------------------------------------
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    13
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN2     
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     50
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         28
+                                                    2         1         22
+
+                                           Probability modeled is Survived=1.
+
+
+                                              Stepwise Selection Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                              Step  0. Intercept entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                   -2 Log L = 68.593
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                21.9658      9      0.0090
+
+
+                                              Step  1. Effect Sex entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      59.059
+                                            SC            72.505      62.883
+                                            -2 Log L      68.593      55.059
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     13.5341      1      0.0002
+                                    Score                13.0231      1      0.0003
+                                    Wald                 11.3276      1      0.0008
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                12.1077      8      0.1465
+
+
+                                 NOTE: No effects for the model in Step 1 are removed.
+
+
+                                             Step  2. Effect Parch entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      53.544
+                                            SC            72.505      59.280
+                                            -2 Log L      68.593      47.544
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     21.0488      2      <.0001
+                                    Score                18.5413      2      <.0001
+                                    Wald                 14.5919      2      0.0007
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 5.0688      7      0.6516
+
+
+                                 NOTE: No effects for the model in Step 2 are removed.
+
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+
+                                             Summary of Stepwise Selection                       
+
+                                   Effect              Number       Score        Wald
+                        Step  Entered  Removed     DF      In  Chi-Square  Chi-Square  Pr > ChiSq
+                       -----  -------  -------  -----  ------  ----------  ----------  ----------
+                           1  Sex                   1       1     13.0231                  0.0003
+                           2  Parch                 1       2      7.4492                  0.0063
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      6.2977      0.0121
+                                         Sex         1     12.4797      0.0004
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.8995    0.5052      3.1704      0.0750                      .     2.458
+         Parch      0           1   -1.2441    0.4958      6.2977      0.0121                -0.5324     0.288
+         Sex        female      1    1.3856    0.3922     12.4797      0.0004                 0.7408     3.997
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.083    0.012     0.580
+                                   Sex   female vs male    15.977    3.434    74.340
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   70.8  Somers' D  0.643
+                             Percent Discordant    6.5  Gamma      0.832
+                             Percent Tied         22.7  Tau-a      0.323
+                             Pairs                 616  c          0.821
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     26         4      3.91        22     22.09
+                                      2      6         4      4.09         2      1.91
+                                      3     15        11     11.09         4      3.91
+                                      4      3         3      2.91         0      0.09
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0983      2      0.9520
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    14
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN2     
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     50
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         28
+                                                    2         1         22
+
+                                           Probability modeled is Survived=1.
+
+
+                                              Forward Selection Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                              Step  0. Intercept entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                   -2 Log L = 68.593
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                21.9658      9      0.0090
+
+
+                                              Step  1. Effect Sex entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      59.059
+                                            SC            72.505      62.883
+                                            -2 Log L      68.593      55.059
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     13.5341      1      0.0002
+                                    Score                13.0231      1      0.0003
+                                    Wald                 11.3276      1      0.0008
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                12.1077      8      0.1465
+
+
+                                             Step  2. Effect Parch entered:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      53.544
+                                            SC            72.505      59.280
+                                            -2 Log L      68.593      47.544
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     21.0488      2      <.0001
+                                    Score                18.5413      2      <.0001
+                                    Wald                 14.5919      2      0.0007
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 5.0688      7      0.6516
+
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+
+                                             Summary of Forward Selection             
+
+                                        Effect          Number       Score
+                                  Step  Entered     DF      In  Chi-Square  Pr > ChiSq
+                                 -----  -------  -----  ------  ----------  ----------
+                                     1  Sex          1       1     13.0231      0.0003
+                                     2  Parch        1       2      7.4492      0.0063
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      6.2977      0.0121
+                                         Sex         1     12.4797      0.0004
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.8995    0.5052      3.1704      0.0750                      .     2.458
+         Parch      0           1   -1.2441    0.4958      6.2977      0.0121                -0.5324     0.288
+         Sex        female      1    1.3856    0.3922     12.4797      0.0004                 0.7408     3.997
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.083    0.012     0.580
+                                   Sex   female vs male    15.977    3.434    74.340
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   70.8  Somers' D  0.643
+                             Percent Discordant    6.5  Gamma      0.832
+                             Percent Tied         22.7  Tau-a      0.323
+                             Pairs                 616  c          0.821
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     26         4      3.91        22     22.09
+                                      2      6         4      4.09         2      1.91
+                                      3     15        11     11.09         4      3.91
+                                      4      3         3      2.91         0      0.09
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0983      2      0.9520
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    15
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN2     
+                                      Response Variable          Survived        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     50
+                                           Number of Observations Used     50
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  Survived  Frequency
+
+                                                    1         0         28
+                                                    2         1         22
+
+                                           Probability modeled is Survived=1.
+
+
+                                             Backward Elimination Procedure
+
+
+                                                Class Level Information    
+
+                                                                  Design
+                                             Class     Value    Variables
+                                             --------  ------  -----  -----
+                                             Embarked  C           1      0
+                                                       Q           0      1
+                                                       S          -1     -1
+                              
+                                             Parch     0           1       
+                                                       1          -1       
+                              
+                                             Pclass    1           1      0
+                                                       2           0      1
+                                                       3          -1     -1
+                              
+                                             Sex       female      1       
+                                                       male       -1       
+                              
+                                             SibSp     0           1       
+                                                       1          -1       
+                              
+                                             Survived  0           1       
+                                                       1          -1       
+
+
+                                      Step  0. The following effects were entered:
+
+
+                               Intercept  Age  Fare  Embarked  Parch  Pclass  Sex  SibSp
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      61.974
+                                            SC            72.505      81.095
+                                            -2 Log L      68.593      41.974
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     26.6186      9      0.0016
+                                    Score                21.9658      9      0.0090
+                                    Wald                 13.3367      9      0.1480
+
+
+                                            Step  1. Effect Fare is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      60.000
+                                            SC            72.505      77.209
+                                            -2 Log L      68.593      42.000
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     26.5926      8      0.0008
+                                    Score                21.9600      8      0.0050
+                                    Wald                 13.4692      8      0.0967
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 0.0257      1      0.8725
+
+
+                                          Step  2. Effect Embarked is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      56.396
+                                            SC            72.505      69.780
+                                            -2 Log L      68.593      42.396
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     26.1974      6      0.0002
+                                    Score                21.8501      6      0.0013
+                                    Wald                 14.1758      6      0.0277
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 0.4156      3      0.9370
+
+
+                                            Step  3. Effect Age is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      54.696
+                                            SC            72.505      66.168
+                                            -2 Log L      68.593      42.696
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     25.8970      5      <.0001
+                                    Score                21.7643      5      0.0006
+                                    Wald                 14.4090      5      0.0132
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 0.6653      4      0.9555
+
+
+                                           Step  4. Effect SibSp is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      53.973
+                                            SC            72.505      63.533
+                                            -2 Log L      68.593      43.973
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     24.6196      4      <.0001
+                                    Score                21.2799      4      0.0003
+                                    Wald                 14.5759      4      0.0057
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 1.7626      5      0.8809
+
+
+                                           Step  5. Effect Pclass is removed:
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           70.593      53.544
+                                            SC            72.505      59.280
+                                            -2 Log L      68.593      47.544
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     21.0488      2      <.0001
+                                    Score                18.5413      2      <.0001
+                                    Wald                 14.5919      2      0.0007
+
+
+                                               Residual Chi-Square Test   
+
+                                             Chi-Square     DF  Pr > ChiSq
+                                             ----------  -----  ----------
+                                                 5.0688      7      0.6516
+
+
+               NOTE: No (additional) effects met the 0.05 significance level for removal from the model.
+
+
+                                            Summary of Backward Elimination            
+
+                                         Effect          Number        Wald
+                                  Step  Removed      DF      In  Chi-Square  Pr > ChiSq
+                                 -----  --------  -----  ------  ----------  ----------
+                                     1  Fare          1       6      0.0257      0.8726
+                                     2  Embarked      2       5      0.3891      0.8232
+                                     3  Age           1       4      0.2916      0.5892
+                                     4  SibSp         1       3      1.1539      0.2827
+                                     5  Pclass        2       2      3.2845      0.1935
+
+
+                                              Type 3 Analysis of Effects      
+
+                                                              Wald            
+                                         Effect     DF  Chi-Square  Pr > ChiSq
+                                         ------  -----  ----------  ----------
+                                         Parch       1      6.2977      0.0121
+                                         Sex         1     12.4797      0.0004
+
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+                                             Standard        Wald                                             
+         Parameter             DF  Estimate     Error  Chi-Square  Pr > ChiSq  Standardized Estimate  Exp(Est)
+         ---------  ------  -----  --------  --------  ----------  ----------  ---------------------  --------
+         Intercept              1    0.8995    0.5052      3.1704      0.0750                      .     2.458
+         Parch      0           1   -1.2441    0.4958      6.2977      0.0121                -0.5324     0.288
+         Sex        female      1    1.3856    0.3922     12.4797      0.0004                 0.7408     3.997
+
+
+                                                 Odds Ratio Estimates               
+
+                                                            Point      95% Wald
+                                   Effect                Estimate  Confidence Limits
+                                   --------------------  --------  -------  --------
+                                   Parch 0 vs 1             0.083    0.012     0.580
+                                   Sex   female vs male    15.977    3.434    74.340
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   70.8  Somers' D  0.643
+                             Percent Discordant    6.5  Gamma      0.832
+                             Percent Tied         22.7  Tau-a      0.323
+                             Pairs                 616  c          0.821
+
+
+                                       Partition for the Hosmer and Lemeshow Test     
+
+                                                   Survived = 1        Survived = 0
+                                  Group  Total  Observed  Expected  Observed  Expected
+                                  -----  -----  --------  --------  --------  --------
+                                      1     26         4      3.91        22     22.09
+                                      2      6         4      4.09         2      1.91
+                                      3     15        11     11.09         4      3.91
+                                      4      3         3      2.91         0      0.09
+
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square     DF  Pr > ChiSq
+                                        ----------  -----  ----------
+                                            0.0983      2      0.9520
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    16
+
+
+                                                   The PLM Procedure
+
+
+
+                                                   Store Information                            
+
+                       Item Store             WORK.TITANIC_LOGISTIC_STEP2                       
+                       Data Set Created From  WORK.TRAIN2                                       
+                       Created By             PROC LOGISTIC                                     
+                       Date Created           28DEC26:07:22:58                                  
+                       Response Variable      Survived                                          
+                       Link Function          Logit                                             
+                       Distribution           Binary                                            
+                       Class Variables        Embarked Parch Pclass Sex SibSp Survived          
+                       Model Effects          Intercept Age Fare Embarked Parch Pclass Sex SibSp
+
+
+
+               Class Level Information
+
+  Class                Levels    Values
+  embarked                  3    C Q S
+  parch                     2    0 1
+  pclass                    3    1 2 3
+  sex                       2    female male
+  sibsp                     2    0 1
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    17
+
+                                         Passenger                Survived_
+                                  Obs        Id       Survived     predict     Success
+
+                                    1       144           0           0         True
+                                    2       147           1           0         Fail
+                                    3       173           1           1         True
+                                    4       263           0           1         Fail
+                                    5       271           0           0         True
+                                    6       283           0           0         True
+                                    7       337           0           0         True
+                                    8       367           1           1         True
+                                    9       403           0           1         Fail
+                                   10       424           0           1         Fail
+                                   11       426           0           0         True
+                                   12       431           1           0         Fail
+                                   13       454           1           0         Fail
+                                   14       467           0           0         True
+                                   15       469           0           0         True
+                                   16       471           0           0         True
+                                   17       488           0           0         True
+                                   18       599           0           0         True
+                                   19       617           0           1         Fail
+                                   20       630           0           0         True
+                                   21       633           1           0         Fail
+                                   22       653           0           0         True
+                                   23       672           0           0         True
+                                   24       790           0           0         True
+                                   25       824           1           1         True
+                                   26       829           1           0         Fail
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    18
+
+                                                   The FREQ Procedure
+
+                                            Success    Frequency     Percent
+                                            --------------------------------
+                                            True             17       65.38
+                                            Fail              9       34.62
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    19
+
+
+                                                   The PLM Procedure
+
+
+
+                                                   Store Information                            
+
+                       Item Store             WORK.TITANIC_LOGISTIC_STEP2                       
+                       Data Set Created From  WORK.TRAIN2                                       
+                       Created By             PROC LOGISTIC                                     
+                       Date Created           28DEC26:07:22:58                                  
+                       Response Variable      Survived                                          
+                       Link Function          Logit                                             
+                       Distribution           Binary                                            
+                       Class Variables        Embarked Parch Pclass Sex SibSp Survived          
+                       Model Effects          Intercept Age Fare Embarked Parch Pclass Sex SibSp
+
+
+
+               Class Level Information
+
+  Class                Levels    Values
+  embarked                  3    C Q S
+  parch                     2    0 1
+  pclass                    3    1 2 3
+  sex                       2    female male
+  sibsp                     2    0 1
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    20
+
+                                         Passenger                Survived_
+                                  Obs        Id       Survived     predict     Success
+
+                                    1       107           1           1         True
+                                    2       138           0           0         True
+                                    3       229           0           0         True
+                                    4       274           0           1         Fail
+                                    5       299           1           0         Fail
+                                    6       310           1           1         True
+                                    7       320           1           1         True
+                                    8       359           1           0         Fail
+                                    9       363           0           1         Fail
+                                   10       388           1           1         True
+                                   11       406           0           0         True
+                                   12       429           0           0         True
+                                   13       435           0           0         True
+                                   14       440           0           0         True
+                                   15       453           0           0         True
+                                   16       570           1           0         Fail
+                                   17       626           0           0         True
+                                   18       709           1           1         True
+                                   19       719           0           0         True
+                                   20       723           0           0         True
+                                   21       738           1           0         Fail
+                                   22       774           0           0         True
+                                   23       786           0           0         True
+                                   24       879           0           0         True
+
+                                               Box Plot for Age vs Class           07:22 Monday, December 28, 2026    21
+
+                                                   The FREQ Procedure
+
+                                            Success    Frequency     Percent
+                                            --------------------------------
+                                            True             18       75.00
+                                            Fail              6       25.00

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-28T07:23:06.294754Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TITANIC1 has 100 observations and 12 variables.",
+    "NOTE: The data set WORK.RANDOUT has 100 observations and 13 variables.",
+    "NOTE: PROCEDURE PLM used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
